@@ -1,0 +1,81 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: gray;
+  margin: 0;
+}
+main {
+  background-color: white;
+  max-width: 1000px;
+  width: 80%;
+  margin: auto;
+  color: orange;
+  padding: 69px;
+}
+ul {
+  display: grid;
+  grid-template-columns: repeat(2, 150px);
+  text-align: center;
+  list-style-type: none;
+  gap: 10px;
+  padding: 0px;
+  margin: 0px;
+}
+li {
+  border-radius: 10px;
+  border-top-left-radius: 0px;
+  background-color: yellowgreen;
+}
+a {
+  text-decoration: none;
+  color: antiquewhite;
+  font-size: 20px;
+
+  display: block;
+  padding: 10px;
+}
+
+nav ul li:hover {
+  background-color: red;
+}
+
+nav {
+    position: fixed;
+    top:0;
+    left: 0;
+    right: 0;
+    background-color: blueviolet;
+}
+
+/*uj anyag halál mindennek vége 
+position
+négy féle érték
+position: static | fixed | sticky | relative| absolute
+
+static -> normál 👍
+
+fixed -> ott marad ahol van mert jó
+
+ragacsos -> ottmarad a helyén görgetésig
+
+kell top,left,right, mert különben halál
+
+csak ha semmi más nem jön be mert elromlik a reszponz lehetségesen
+
+*/
+
+#iksz {
+    color: rebeccapurple;
+    font-size: 50px;
+    font-weight: bold;
+    position: absolute;
+    bottom:0;
+    right:0;
+}
+
+#szoveg {
+    position: relative; /*az ikszet ehez képest helyezi el? tessék?*/
+    border: 2px solid green;
+    
+}

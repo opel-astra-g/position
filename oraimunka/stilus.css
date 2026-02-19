@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+main {
+  background-color: rgb(110, 110, 110);
+  width: 80%;
+  margin: auto;
+  color: white;
+}
+body {
+  background-color: black;
+}
+header {
+  background-color: rgb(41, 41, 41);
+  padding: 10px;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  border: 1px solid red;
+}
+.lorem {
+  background-color: rgb(73, 73, 73);
+  margin: 10px;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+#kosar {
+  margin: auto;
+  width: 80px;
+  font-size: 30px;
+  position: relative;
+}
+.szam {
+    position: absolute;
+    font-size: 20px;
+    left:30px;
+    font-weight: bold;
+
+    background-color: red;
+    border-radius: 100%;
+    
+}
+
+header p {
+    padding: 2px;
+    color: white;
+}
+
+img {
+    width: 100%;
+    border-top-left-radius: 9px;
+    border-top-right-radius: 9px;
+    border-bottom: 2px solid rgb(73, 73, 73);
+}
+
+.kartya {
+    max-width: 300px;
+    border: 2px solid rgb(73, 73, 73);
+    border-radius: 10px;
+}
+.kartya_kep {
+    position: relative;
+}
+section {
+    margin: 10px;
+}
+.kepen_ikon {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    font-size: 20px;
+    background-color: rgb(52, 52, 175);
+    padding: 5px;
+    border-radius: 5px;
+}
